@@ -11,5 +11,7 @@ test("renders App without crashing", () => {
     </Provider>
   );
 
-  expect(container.querySelector(".app")).toBeInTheDocument();
+  expect(container.querySelector("h4")).toHaveTextContent(
+    "Create React App on TypeScript with REDUX"
+  );
 });
