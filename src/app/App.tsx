@@ -4,16 +4,17 @@ import { Container } from "@mui/material";
 import { RippleBadge } from "./MaterialTheme/styled";
 import { Link, Route, Switch, useLocation } from "react-router-dom";
 
-import { HomePage } from "./screens/homePage/index";
-import { ProductsPage } from "./screens/productsPage";
-import { OrdersPage } from "./screens/ordersPage";
-import { UserPage } from "./screens/userPage";
-import { Footer } from "./components/footer";
-import { HomeNavbar } from "./components/headers/HomeNavbar";
-import { OtherNavbar } from "./components/headers/OtherNavbar";
-import "../css/app.css";
+import  HomePage  from "./screens/homePage/index";
+import  ProductsPage  from "./screens/productsPage";
+import  OrdersPage  from "./screens/ordersPage";
+import UserPage from "./screens/userPage";
+import  Footer  from "./components/footer";
+import  HomeNavbar  from "./components/headers/HomeNavbar";
+import  OtherNavbar  from "./components/headers/OtherNavbar";
+import "../css/index.css";
 import "../css/navbar.css";
-import { HelpPage } from "./screens/helpPage";
+import "../css/footer.css";
+import  HelpPage  from "./screens/helpPage";
 
 function App() {
   const location = useLocation();
